@@ -1,0 +1,55 @@
+--------- beginning of main
+12-02 09:32:59.810 22025 22025 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@44b984
+12-02 09:32:59.865 22025 22025 D InsetsController: hide(ime(), fromIme=false)
+12-02 09:32:59.865 22025 22025 I ImeTracker: com.mtgscanner:643fa942: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 09:32:59.866 22025 22025 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-02 09:33:55.467 22025 22025 D InsetsController: hide(ime(), fromIme=false)
+12-02 09:33:55.468 22025 22025 I ImeTracker: com.mtgscanner:52f91541: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 09:33:57.769 22025 22025 D InsetsController: show(ime(), fromIme=false)
+12-02 09:33:57.770 22025 22025 I ImeTracker: com.mtgscanner:dc7f9040: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+--------- beginning of system
+12-02 09:33:57.770 22025 22025 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-02 09:33:57.778 22025 22025 I AssistStructure: Flattened final assist data: 860 bytes, containing 2 windows, 6 views
+12-02 09:33:57.784 22025 22025 I ImeTracker: com.mtgscanner:b5f98d9a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-02 09:33:57.784 22025 22025 D InsetsController: show(ime(), fromIme=false)
+12-02 09:33:57.784 22025 22025 I ImeTracker: com.mtgscanner:b5f98d9a: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-02 09:33:57.790 22025 22025 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-02 09:33:58.394 22025 22025 I ImeTracker: com.mtgscanner:dc7f9040: onShown
+12-02 09:33:58.515 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719014, 21825624, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.516 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719036, 32655958, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.516 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719058, 32120692, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.516 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719080, 31653526, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.517 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719110, 22317694, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.517 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719125, 30510728, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed App frame:UNKNOWN: 3, 719140, 34852662, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:UNKNOWN: 3, 719140, 34852662, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719155, 30969796, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719169, 32472630, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719184, 36816164, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719199, 35653798, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719214, 40557032, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719229, 58082366, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719267, 48969568, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.518 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 719282, 50656302, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-02 09:33:58.519 22025 22141 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+12-02 09:34:01.249 22025 22025 I ImeTracker: com.mtgscanner:6963941a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+12-02 09:34:01.250 22025 22025 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@e673f30
+12-02 09:34:01.250 22025 22025 D InsetsController: hide(ime(), fromIme=false)
+12-02 09:34:01.251 22025 22025 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-02 09:34:01.628 22025 22025 I ImeTracker: system_server:a5e6dbe3: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-02 09:34:01.658 22025 22025 W FrameTracker: Missed App frame:UNKNOWN: 3, 720486, 19193352, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.660 22025 22025 W FrameTracker: Missed SF frame:UNKNOWN: 3, 720486, 19193352, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.661 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720508, 21095520, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.661 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720516, 32191954, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.661 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720524, 34092588, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.662 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720532, 27866622, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.662 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720539, 39247656, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.662 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720555, 45083024, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.662 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720563, 50519258, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.663 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720571, 44844292, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.664 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720594, 43100694, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.664 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720624, 48087962, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.664 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720639, 48305396, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.666 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720654, 48946630, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.666 22025 22025 W FrameTracker: Missed SF frame:JANK_COMPOSER, 720669, 51142764, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-02 09:34:01.670 22025 22141 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
