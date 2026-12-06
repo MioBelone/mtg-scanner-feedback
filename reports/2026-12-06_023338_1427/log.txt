@@ -1,0 +1,894 @@
+--------- beginning of main
+12-06 02:18:24.624  4274  4274 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:18:24.637  4274  4274 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:18:24.638  4274  4274 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:18:24.638  4274  4274 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:18:24.651  4274  4274 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:18:24.700  4274  4274 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:18:24.700  4274  4274 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:18:25.081  4274  4274 D nativeloader: Configuring clns-9 for other apk /data/app/~~AUMoMWV_AK0pfjdyBOFJ_Q==/com.mtgscanner-5xvLmkBGllkfI2vDu4P4eA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~AUMoMWV_AK0pfjdyBOFJ_Q==/com.mtgscanner-5xvLmkBGllkfI2vDu4P4eA==/lib/x86_64:/data/app/~~AUMoMWV_AK0pfjdyBOFJ_Q==/com.mtgscanner-5xvLmkBGllkfI2vDu4P4eA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:18:25.087  4274  4274 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:18:25.091  4274  4274 V GraphicsEnvironment: Currently set values for:
+12-06 02:18:25.091  4274  4274 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:18:25.092  4274  4274 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:18:25.092  4274  4274 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:18:25.092  4274  4274 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:18:25.092  4274  4274 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:18:25.092  4274  4274 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:18:25.165  4274  4274 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:18:25.262  4274  4274 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:18:25.270  4274  4295 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:18:25.272  4274  4295 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:18:25.293  4274  4295 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:18:25.317  4274  4295 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+12-06 02:18:25.357  4274  4295 D WM-SystemJobScheduler: Scheduling work ID 06018300-ef54-43f5-923f-e79133654ccc (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 78
+--------- beginning of system
+12-06 02:18:25.400  4274  4298 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-06 02:18:25.402  4274  4274 I com.mtgscanner: AssetManager2(0x7a512806a698) locale list changing from [] to [en-US]
+12-06 02:18:25.433  4274  4298 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 02:18:25.434  4274  4298 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 02:18:25.441  4274  4298 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:18:25.444  4274  4274 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+12-06 02:18:25.445  4274  4274 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 02:18:25.519  4274  4274 W HWUI    : Unknown dataspace 0
+12-06 02:18:25.812  4274  4280 I com.mtgscanner: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-06 02:18:26.786  4274  4274 I com.mtgscanner: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-06 02:18:26.791  4274  4286 I HWUI    : Davey! duration=1251ms; Flags=1, FrameTimelineVsyncId=6150, IntendedVsync=178867046476, Vsync=178867046476, InputEventId=0, HandleInputStart=178868260500, AnimationStart=178868276000, PerformTraversalsStart=178868298900, DrawStart=179783034000, FrameDeadline=178883713142, FrameStartTime=178868253300, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=179802305200, SyncStart=179802507000, IssueDrawCommandsStart=179802610700, SwapBuffers=180062468300, FrameCompleted=180118800100, DequeueBufferDuration=20900, QueueBufferDuration=206400, GpuCompleted=180118800100, SwapBuffersCompleted=180115224400, DisplayPresentTime=0, CommandSubmissionCompleted=180062468300, 
+12-06 02:18:26.816  4274  4274 I Choreographer: Skipped 70 frames!  The application may be doing too much work on its main thread.
+12-06 02:18:26.922  4274  4274 W HWUI    : Image decoding logging dropped!
+12-06 02:18:27.076  4274  4286 I HWUI    : Davey! duration=1433ms; Flags=0, FrameTimelineVsyncId=6172, IntendedVsync=178967046472, Vsync=180133713092, InputEventId=0, HandleInputStart=180149849800, AnimationStart=180149865300, PerformTraversalsStart=180205155300, DrawStart=180236698900, FrameDeadline=180150379758, FrameStartTime=180149412900, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=180262120100, SyncStart=180262239500, IssueDrawCommandsStart=180262344000, SwapBuffers=180374767100, FrameCompleted=180401059200, DequeueBufferDuration=20300, QueueBufferDuration=187300, GpuCompleted=180401059200, SwapBuffersCompleted=180385034800, DisplayPresentTime=0, CommandSubmissionCompleted=180374767100, 
+12-06 02:18:27.079  4274  4274 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:18:27.079  4274  4274 I ImeTracker: com.mtgscanner:d7fc97e5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:18:27.752  4274  4274 I Choreographer: Skipped 40 frames!  The application may be doing too much work on its main thread.
+12-06 02:18:27.773  4274  4287 I HWUI    : Davey! duration=796ms; Flags=0, FrameTimelineVsyncId=6303, IntendedVsync=180283713086, Vsync=180383713082, InputEventId=0, HandleInputStart=180395313300, AnimationStart=180395360600, PerformTraversalsStart=180400719100, DrawStart=180400948200, FrameDeadline=180450379746, FrameStartTime=180393387000, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=180405473000, SyncStart=180409513700, IssueDrawCommandsStart=180409598300, SwapBuffers=181048429700, FrameCompleted=181083980400, DequeueBufferDuration=21700, QueueBufferDuration=166100, GpuCompleted=181083867000, SwapBuffersCompleted=181083980400, DisplayPresentTime=0, CommandSubmissionCompleted=181048429700, 
+12-06 02:18:27.823  4274  4286 I HWUI    : Davey! duration=725ms; Flags=0, FrameTimelineVsyncId=6378, IntendedVsync=180417046414, Vsync=181083713054, InputEventId=0, HandleInputStart=181086036700, AnimationStart=181086081500, PerformTraversalsStart=181093655700, DrawStart=181093722900, FrameDeadline=181150379718, FrameStartTime=181085634900, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=181096901200, SyncStart=181106542600, IssueDrawCommandsStart=181106592300, SwapBuffers=181107489300, FrameCompleted=181151921000, DequeueBufferDuration=4848900, QueueBufferDuration=202800, GpuCompleted=181151921000, SwapBuffersCompleted=181142001200, DisplayPresentTime=0, CommandSubmissionCompleted=181107489300, 
+12-06 02:18:28.049  4274  4295 W com.mtgscanner: Long monitor contention with owner DefaultDispatcher-worker-4 (4316) at void coil.disk.DiskLruCache.initialize()(DiskLruCache.kt:184) waiters=0 in coil.disk.DiskLruCache$Snapshot coil.disk.DiskLruCache.get(java.lang.String) for 150ms
+12-06 02:18:28.140  4274  4317 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:18:28.172  4274  4296 W HWUI    : Image decoding logging dropped!
+12-06 02:18:28.174  4274  4316 W HWUI    : Image decoding logging dropped!
+12-06 02:18:28.179  4274  4295 W HWUI    : Image decoding logging dropped!
+12-06 02:18:30.799  4323  4323 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:18:30.799  4323  4323 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:18:31.271  4274  4324 D ProfileInstaller: Installing profile for com.mtgscanner
+12-06 02:19:06.012  4274  4274 D WM-DelayedWorkTracker: Scheduling work 06018300-ef54-43f5-923f-e79133654ccc
+12-06 02:19:06.013  4274  4274 D WM-GreedyScheduler: Starting tracking for 06018300-ef54-43f5-923f-e79133654ccc
+12-06 02:19:06.018  4274  4316 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-06 02:19:06.020  4274  4314 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-06 02:19:06.020  4274  4314 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-06 02:19:06.020  4274  4314 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-06 02:19:06.022  4274  4295 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0)
+12-06 02:19:06.028  4274  4295 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0)
+12-06 02:19:06.034  4274  4274 D WM-WorkerWrapper: Starting work for com.mtgscanner.data.sync.CardDataSyncWorker
+12-06 02:19:06.038  4274  4296 I WM-Processor: Moving WorkSpec (06018300-ef54-43f5-923f-e79133654ccc) to the foreground
+12-06 02:19:06.045  4274  4274 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:19:06.046  4274  4274 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 06018300-ef54-43f5-923f-e79133654ccc, notificationType :1)
+12-06 02:19:06.047  4274  4315 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-06 02:19:06.050  4274  4274 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 06018300-ef54-43f5-923f-e79133654ccc, notificationType :1)
+12-06 02:19:08.234  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 7532KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9263KB/18MB, paused 1.221ms,7.554ms total 53.422ms
+12-06 02:19:13.053  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9519KB/18MB, paused 1.183ms,6.058ms total 61.938ms
+12-06 02:19:22.001  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10088KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 8935KB/17MB, paused 1.218ms,5.360ms total 45.653ms
+12-06 02:19:28.702  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9916KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9647KB/18MB, paused 6.280ms,3.845ms total 90.178ms
+12-06 02:19:29.957  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 11MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10179KB/19MB, paused 3.219ms,4.604ms total 147.094ms
+12-06 02:19:33.229  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10044KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9971KB/19MB, paused 6.060ms,2.455ms total 99.121ms
+12-06 02:19:35.498  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 8848KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9367KB/18MB, paused 1.299ms,6.951ms total 60.393ms
+12-06 02:19:36.586  4274  4274 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0)
+12-06 02:19:36.596  4274  4296 D WM-Processor: Work WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0) is already enqueued for processing
+12-06 02:19:36.705  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9584KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9287KB/18MB, paused 5.971ms,11.939ms total 88.168ms
+12-06 02:19:37.967  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 8804KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9731KB/19MB, paused 6.853ms,3.344ms total 78.580ms
+12-06 02:19:43.100  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 11MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9787KB/19MB, paused 10.263ms,6.218ms total 122.342ms
+12-06 02:19:50.176  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9503KB/18MB, paused 1.109ms,6.960ms total 61.768ms
+12-06 02:19:54.008  4274  4315 I com.mtgscanner: IncrementDisableThreadFlip blocked for 5.715ms
+12-06 02:19:54.027  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9819KB/19MB, paused 1.522ms,5.504ms total 65.938ms
+12-06 02:19:56.890  4274  4281 W com.mtgscanner: Suspending all threads took: 5.287ms
+12-06 02:19:56.914  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9607KB/18MB, paused 6.888ms,3.053ms total 67.388ms
+12-06 02:19:58.760  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9631KB/18MB, paused 6.228ms,3.672ms total 81.133ms
+12-06 02:20:11.530  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9964KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9879KB/19MB, paused 1.544ms,8.944ms total 63.842ms
+12-06 02:20:25.528  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10164KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9823KB/19MB, paused 1.170ms,5.649ms total 60.359ms
+12-06 02:20:26.697  4274  4274 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-06 02:20:29.953  4274  4315 I com.mtgscanner: IncrementDisableThreadFlip blocked for 10.195ms
+12-06 02:20:29.978  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 11MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9619KB/18MB, paused 7.997ms,6.576ms total 111.448ms
+12-06 02:20:31.007  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9740KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9415KB/18MB, paused 7.566ms,7.934ms total 223.161ms
+12-06 02:20:34.013  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9580KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9547KB/18MB, paused 1.574ms,6.116ms total 66.356ms
+12-06 02:20:45.152  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9547KB/18MB, paused 5.210ms,2.376ms total 60.655ms
+12-06 02:20:48.680  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10128KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9691KB/18MB, paused 1.686ms,5.797ms total 84.613ms
+12-06 02:21:12.483  4274  4281 W com.mtgscanner: Suspending all threads took: 5.584ms
+12-06 02:21:12.521  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9707KB/18MB, paused 7.493ms,5.036ms total 89.907ms
+12-06 02:21:17.822  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9564KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9575KB/18MB, paused 5.196ms,2.842ms total 85.040ms
+12-06 02:21:21.691  4274  4281 W com.mtgscanner: Suspending all threads took: 29.923ms
+12-06 02:21:22.063  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 35.584ms,52.796ms total 611.593ms
+12-06 02:21:24.271  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 11MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9979KB/19MB, paused 2.065ms,8.613ms total 214.933ms
+12-06 02:21:26.719  4274  4274 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-06 02:21:30.050  4274  4315 I com.mtgscanner: IncrementDisableThreadFlip blocked for 5.009ms
+12-06 02:21:36.045  4274  4296 I com.mtgscanner: IncrementDisableThreadFlip blocked for 5.778ms
+12-06 02:21:36.056  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9960KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9607KB/18MB, paused 1.042ms,5.717ms total 62.509ms
+12-06 02:21:49.227  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9651KB/18MB, paused 1.709ms,9.648ms total 71.979ms
+12-06 02:21:57.532  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9792KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 3.424ms,9.344ms total 84.957ms
+12-06 02:21:58.250  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9619KB/18MB, paused 1.504ms,5.322ms total 69.605ms
+12-06 02:22:05.169  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10088KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9571KB/18MB, paused 1.044ms,5.736ms total 86.416ms
+12-06 02:22:09.046  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9448KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10015KB/19MB, paused 1.349ms,8.865ms total 63.915ms
+12-06 02:22:12.585  4274  4308 I com.mtgscanner: IncrementDisableThreadFlip blocked for 5.545ms
+12-06 02:22:12.599  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9571KB/18MB, paused 1.208ms,5.496ms total 54.441ms
+12-06 02:22:14.673  4274  4315 I com.mtgscanner: IncrementDisableThreadFlip blocked for 8.216ms
+12-06 02:22:25.175  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10148KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9731KB/19MB, paused 1.503ms,5.043ms total 62.835ms
+12-06 02:22:26.463  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 11MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 1.562ms,5.172ms total 91.403ms
+12-06 02:22:26.748  4274  4274 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-06 02:22:37.896  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9603KB/18MB, paused 1.806ms,7.730ms total 80.494ms
+12-06 02:22:49.567  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9196KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 7.414ms,3.353ms total 90.517ms
+12-06 02:22:53.088  4274  4281 I com.mtgscanner: Background concurrent mark compact GC freed 9244KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9651KB/18MB, paused 1.336ms,8.839ms total 86.287ms
+12-06 02:22:54.726  4274  4316 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=06018300-ef54-43f5-923f-e79133654ccc, class=com.mtgscanner.data.sync.CardDataSyncWorker, tags={ com.mtgscanner.data.sync.CardDataSyncWorker } ]
+12-06 02:22:54.731  4274  4316 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver disabled
+12-06 02:22:54.733  4274  4274 D WM-Processor: Processor 06018300-ef54-43f5-923f-e79133654ccc executed; reschedule = false
+12-06 02:22:54.733  4274  4274 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0)
+12-06 02:22:54.734  4274  4274 D WM-SystemFgDispatcher: Removing Notification (id: 41, workSpecId: WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0), notificationType: 1
+12-06 02:22:54.734  4274  4274 D WM-SystemJobService: 06018300-ef54-43f5-923f-e79133654ccc executed on JobScheduler
+12-06 02:22:54.735  4274  4274 I WM-SystemFgDispatcher: Stopping foreground service
+12-06 02:22:54.741  4274  4274 D WM-SystemFgService: Shutting down.
+12-06 02:22:54.742  4274  4316 D WM-SystemJobScheduler: Cancelling work ID 06018300-ef54-43f5-923f-e79133654ccc, Job ID 78
+12-06 02:22:54.744  4274  4316 D WM-GreedyScheduler: Cancelling work ID 06018300-ef54-43f5-923f-e79133654ccc
+12-06 02:22:54.759  4274  4316 D WM-WorkConstraintsTrack: NetworkRequestConstraintController unregister shared callback
+12-06 02:22:54.761  4274  4274 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=06018300-ef54-43f5-923f-e79133654ccc, generation=0)
+12-06 02:23:29.953  4493  4493 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:23:29.970  4493  4493 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:23:29.971  4493  4493 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:23:29.971  4493  4493 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:23:29.984  4493  4493 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:23:30.062  4493  4493 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:23:30.062  4493  4493 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:23:30.647  4493  4493 D nativeloader: Configuring clns-9 for other apk /data/app/~~QI_x7xPxOlWJHm8SZlncKA==/com.mtgscanner-fZDFP8BBxXaKtPEEhNBGFg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~QI_x7xPxOlWJHm8SZlncKA==/com.mtgscanner-fZDFP8BBxXaKtPEEhNBGFg==/lib/x86_64:/data/app/~~QI_x7xPxOlWJHm8SZlncKA==/com.mtgscanner-fZDFP8BBxXaKtPEEhNBGFg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:23:30.650  4493  4493 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:23:30.660  4493  4493 V GraphicsEnvironment: Currently set values for:
+12-06 02:23:30.660  4493  4493 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:23:30.660  4493  4493 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:23:30.660  4493  4493 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:23:30.661  4493  4493 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:23:30.661  4493  4493 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:23:30.661  4493  4493 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:23:30.736  4493  4493 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:23:30.847  4493  4493 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:23:30.856  4493  4536 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:23:30.858  4493  4536 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:23:30.879  4493  4536 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:23:31.001  4493  4539 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-06 02:23:31.004  4493  4493 I com.mtgscanner: AssetManager2(0x7a512806a698) locale list changing from [] to [en-US]
+12-06 02:23:31.020  4493  4536 W JobInfo : Requested important-while-foreground flag for job79 is ignored and takes no effect
+12-06 02:23:31.020  4493  4536 D WM-SystemJobScheduler: Scheduling work ID 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 79
+12-06 02:23:31.029  4493  4536 D WM-GreedyScheduler: Starting tracking for 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69
+12-06 02:23:31.039  4493  4536 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-06 02:23:31.046  4493  4536 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+12-06 02:23:31.047  4493  4539 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 02:23:31.048  4493  4539 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 02:23:31.052  4493  4541 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-06 02:23:31.052  4493  4541 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-06 02:23:31.052  4493  4541 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-06 02:23:31.060  4493  4539 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:23:31.061  4493  4536 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0)
+12-06 02:23:31.064  4493  4493 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+12-06 02:23:31.065  4493  4493 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 02:23:31.078  4493  4536 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0)
+12-06 02:23:31.196  4493  4493 W HWUI    : Unknown dataspace 0
+12-06 02:23:31.208  4493  4493 D WM-WorkerWrapper: Starting work for com.mtgscanner.data.sync.CardDataSyncWorker
+12-06 02:23:31.215  4493  4537 I WM-Processor: Moving WorkSpec (5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69) to the foreground
+12-06 02:23:31.546  4493  4498 I com.mtgscanner: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-06 02:23:32.530  4493  4493 I com.mtgscanner: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-06 02:23:32.532  4493  4493 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0)
+12-06 02:23:32.535  4493  4537 D WM-Processor: Work WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0) is already enqueued for processing
+12-06 02:23:32.537  4493  4493 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:23:32.538  4493  4493 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, notificationType :1)
+12-06 02:23:32.538  4493  4503 I HWUI    : Davey! duration=1327ms; Flags=1, FrameTimelineVsyncId=124882, IntendedVsync=484533700916, Vsync=484533700916, InputEventId=0, HandleInputStart=484543342700, AnimationStart=484543361900, PerformTraversalsStart=484543391700, DrawStart=485531591000, FrameDeadline=484550367582, FrameStartTime=484543331000, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=485550427100, SyncStart=485550631200, IssueDrawCommandsStart=485550718200, SwapBuffers=485808147000, FrameCompleted=485861092800, DequeueBufferDuration=21900, QueueBufferDuration=260100, GpuCompleted=485860989000, SwapBuffersCompleted=485861092800, DisplayPresentTime=0, CommandSubmissionCompleted=485808147000, 
+12-06 02:23:32.542  4493  4493 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, notificationType :1)
+12-06 02:23:32.544  4493  4537 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-06 02:23:32.575  4493  4493 I Choreographer: Skipped 75 frames!  The application may be doing too much work on its main thread.
+12-06 02:23:32.727  4493  4493 W HWUI    : Image decoding logging dropped!
+12-06 02:23:32.858  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:23:32.858  4493  4493 I ImeTracker: com.mtgscanner:6976ef01: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:23:32.873  4493  4543 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, class=com.mtgscanner.data.sync.CardDataSyncWorker, tags={ com.mtgscanner.data.sync.CardDataSyncWorker } ]
+12-06 02:23:32.873  4493  4508 I HWUI    : Davey! duration=1543ms; Flags=0, FrameTimelineVsyncId=124966, IntendedVsync=484650367578, Vsync=485900367528, InputEventId=0, HandleInputStart=485909947200, AnimationStart=485909982600, PerformTraversalsStart=486002652500, DrawStart=486044020900, FrameDeadline=485883700862, FrameStartTime=485908242800, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=486067991100, SyncStart=486075844600, IssueDrawCommandsStart=486075964600, SwapBuffers=486171361000, FrameCompleted=486201442200, DequeueBufferDuration=21400, QueueBufferDuration=367600, GpuCompleted=486201442200, SwapBuffersCompleted=486186304100, DisplayPresentTime=0, CommandSubmissionCompleted=486171361000, 
+12-06 02:23:32.883  4493  4543 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver disabled
+12-06 02:23:33.163  4493  4543 W com.mtgscanner: Long monitor contention with owner DefaultDispatcher-worker-5 (4562) at void coil.disk.DiskLruCache.initialize()(DiskLruCache.kt:184) waiters=0 in coil.disk.DiskLruCache$Snapshot coil.disk.DiskLruCache.get(java.lang.String) for 101ms
+12-06 02:23:33.217  4493  4565 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:23:33.384  4493  4543 W HWUI    : Image decoding logging dropped!
+12-06 02:23:33.386  4493  4562 W HWUI    : Image decoding logging dropped!
+12-06 02:23:33.387  4493  4536 W HWUI    : Image decoding logging dropped!
+12-06 02:23:33.576  4493  4493 D WM-Processor: Processor 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69 executed; reschedule = false
+12-06 02:23:33.577  4493  4493 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0)
+12-06 02:23:33.577  4493  4493 D WM-SystemJobService: 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69 executed on JobScheduler
+12-06 02:23:33.579  4493  4493 D WM-SystemFgDispatcher: Removing Notification (id: 41, workSpecId: WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0), notificationType: 1
+12-06 02:23:33.580  4493  4536 D WM-SystemJobScheduler: Cancelling work ID 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, Job ID 79
+12-06 02:23:33.582  4493  4536 D WM-GreedyScheduler: Cancelling work ID 5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69
+12-06 02:23:33.586  4493  4493 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-06 02:23:33.590  4493  4508 I HWUI    : Davey! duration=801ms; Flags=0, FrameTimelineVsyncId=125183, IntendedVsync=486100367520, Vsync=486183700850, InputEventId=0, HandleInputStart=486192528100, AnimationStart=486192546500, PerformTraversalsStart=486204187000, DrawStart=486204273800, FrameDeadline=486250367514, FrameStartTime=486192514500, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=486211446600, SyncStart=486212501700, IssueDrawCommandsStart=486212593700, SwapBuffers=486855021900, FrameCompleted=486903300100, DequeueBufferDuration=31600, QueueBufferDuration=266300, GpuCompleted=486903143700, SwapBuffersCompleted=486903300100, DisplayPresentTime=0, CommandSubmissionCompleted=486855021900, 
+12-06 02:23:33.591  4493  4536 D WM-WorkConstraintsTrack: NetworkRequestConstraintController unregister shared callback
+12-06 02:23:33.631  4493  4493 I WM-SystemFgDispatcher: Stopping foreground service
+12-06 02:23:33.631  4493  4493 D WM-SystemFgService: Shutting down.
+12-06 02:23:33.638  4493  4493 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=5a6b5f1b-b14a-42a8-adbd-f0c5f92d9b69, generation=0)
+12-06 02:23:33.677  4493  4503 I HWUI    : Davey! duration=746ms; Flags=0, FrameTimelineVsyncId=125292, IntendedVsync=486233700848, Vsync=486917034154, InputEventId=0, HandleInputStart=486919750100, AnimationStart=486919778800, PerformTraversalsStart=486927121600, DrawStart=486927186500, FrameDeadline=486983700818, FrameStartTime=486919201100, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=486946940300, SyncStart=486961591100, IssueDrawCommandsStart=486961712400, SwapBuffers=486963218200, FrameCompleted=486994736300, DequeueBufferDuration=20800, QueueBufferDuration=154000, GpuCompleted=486994631400, SwapBuffersCompleted=486994736300, DisplayPresentTime=0, CommandSubmissionCompleted=486963218200, 
+12-06 02:23:36.427  4493  4570 D ProfileInstaller: Installing profile for com.mtgscanner
+12-06 02:23:44.394  4493  4536 W HWUI    : Image decoding logging dropped!
+12-06 02:23:44.411  4493  4536 W HWUI    : Image decoding logging dropped!
+12-06 02:23:51.028  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:23:51.029  4493  4493 I ImeTracker: com.mtgscanner:2c35e9fc: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-06 02:23:51.030  4493  4493 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-06 02:23:51.047  4493  4493 I AssistStructure: Flattened final assist data: 696 bytes, containing 2 windows, 5 views
+12-06 02:23:51.794  4493  4493 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.mtgscanner
+12-06 02:23:52.103  4493  4493 I ImeTracker: system_server:a91836a0: onShown
+12-06 02:23:52.164  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126719, 12365708, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.164  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126762, 13840342, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.164  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126798, 9691376, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.164  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126834, 14675810, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126867, 9493044, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126899, 12470678, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126928, 12103412, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126950, 14386546, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 126986, 13496680, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127008, 11882014, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127044, 12410148, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127073, 16447782, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127102, 13579516, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127131, 13472150, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127160, 13971584, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127182, 7564318, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127218, 12236952, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127240, 12353086, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.165  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 127276, 14783520, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:23:52.166  4493  4626 V PerfettoTrigger: Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+12-06 02:23:59.070  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@b8374d9
+12-06 02:23:59.070  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@6fb3e77
+12-06 02:23:59.123  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:23:59.123  4493  4493 I ImeTracker: com.mtgscanner:eeb7a1a7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:23:59.141  4493  4493 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-06 02:23:59.143  4493  4493 E ImeBackDispatcher: Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 213958580
+12-06 02:23:59.246  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@fdf814
+12-06 02:23:59.559  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128378, 61106370, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.559  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128407, 74223404, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.559  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128451, 64129672, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.559  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128466, 67074706, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128510, 47199974, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128532, 51472208, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128554, 37019976, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128569, 43384710, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128584, 46791644, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128599, 50110978, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128614, 47880312, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128629, 53552146, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128643, 61135380, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128666, 47919848, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.560  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 128681, 50982082, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:23:59.561  4493  4626 V PerfettoTrigger: Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-81
+12-06 02:24:00.189  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@f3cf081
+12-06 02:24:10.512  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:10.512  4493  4493 I ImeTracker: com.mtgscanner:fb8ce72f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:24:16.881  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:24:16.881  4493  4493 I ImeTracker: com.mtgscanner:2e060bfa: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-06 02:24:16.882  4493  4493 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-06 02:24:16.887  4493  4493 I AssistStructure: Flattened final assist data: 852 bytes, containing 2 windows, 6 views
+12-06 02:24:16.892  4493  4493 I ImeTracker: com.mtgscanner:d4949598: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-06 02:24:16.893  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:24:16.893  4493  4493 I ImeTracker: com.mtgscanner:d4949598: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-06 02:24:16.895  4493  4493 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-06 02:24:17.282  4493  4499 I com.mtgscanner: Background concurrent mark compact GC freed 6033KB AllocSpace bytes, 4(80KB) LOS objects, 49% free, 9479KB/18MB, paused 4.653ms,8.305ms total 122.349ms
+12-06 02:24:17.417  4493  4493 I ImeTracker: com.mtgscanner:2e060bfa: onShown
+12-06 02:24:17.535  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129880, 13667320, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129909, 14833954, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129931, 17615988, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129953, 17018822, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129968, 16778056, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129983, 18976890, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 129998, 19411724, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130013, 29801758, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130028, 33886092, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130043, 30984926, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130058, 31549860, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130073, 31018794, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130088, 31917628, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.536  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130103, 30879662, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.537  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130118, 30626596, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.537  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130133, 31578630, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.537  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130148, 32115364, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.537  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130163, 32979498, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.537  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 130178, 31479432, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:17.537  4493  4626 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+12-06 02:24:20.738  4493  4493 I ImeTracker: com.mtgscanner:7f99aac5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+12-06 02:24:20.738  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@96fb380
+12-06 02:24:20.739  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:20.739  4493  4493 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-06 02:24:21.104  4493  4493 I ImeTracker: system_server:45e98f3e: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-06 02:24:21.129  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131620, 13656200, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.129  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131635, 14590934, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.129  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131643, 15204668, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131651, 15916602, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131659, 15792236, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131667, 13548970, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131675, 14591904, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131683, 13072038, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131691, 15193772, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131699, 14912506, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131707, 14069140, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131715, 14369274, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131723, 13804908, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.130  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131738, 14436942, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.131  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131753, 13598976, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.131  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131768, 14999710, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.131  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131783, 13646944, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.131  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131798, 13220078, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.131  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 131813, 14109912, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:21.131  4493  4626 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+12-06 02:24:28.903  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@c76396
+12-06 02:24:28.942  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:28.943  4493  4493 I ImeTracker: com.mtgscanner:1e4998c6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:24:28.944  4493  4493 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-06 02:24:29.843  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:29.843  4493  4493 I ImeTracker: com.mtgscanner:ffee93d4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:24:31.389  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:24:31.389  4493  4493 I ImeTracker: com.mtgscanner:1135bd6f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-06 02:24:31.390  4493  4493 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-06 02:24:31.394  4493  4493 I AssistStructure: Flattened final assist data: 852 bytes, containing 2 windows, 6 views
+12-06 02:24:31.399  4493  4493 I ImeTracker: com.mtgscanner:9222a8c7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-06 02:24:31.399  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:24:31.399  4493  4493 I ImeTracker: com.mtgscanner:9222a8c7: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-06 02:24:31.400  4493  4493 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-06 02:24:31.845  4493  4493 I ImeTracker: com.mtgscanner:1135bd6f: onShown
+12-06 02:24:31.907  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 132956, 15630864, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 132978, 15596698, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133007, 16773432, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133029, 18381166, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133044, 14600500, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133059, 12932334, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133074, 13119368, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133089, 14363402, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.908  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133104, 15057036, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133119, 14247670, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133134, 17812304, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133149, 13604938, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133164, 15685872, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133179, 13211306, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133194, 14992540, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.909  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133209, 16626574, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.910  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133224, 13553908, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.910  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133239, 18001042, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.910  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133254, 23198476, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:31.910  4493  4626 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+12-06 02:24:32.528  4493  4493 I ImeTracker: com.mtgscanner:865c3381: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+12-06 02:24:32.528  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@9286218
+12-06 02:24:32.529  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:32.529  4493  4493 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-06 02:24:32.887  4493  4493 I ImeTracker: system_server:3aabaca2: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-06 02:24:32.912  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133555, 11800238, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.912  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133570, 13573572, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.912  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133578, 15100506, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.912  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133586, 14277740, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.912  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133594, 12298274, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.912  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133602, 13269008, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133610, 15974942, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133618, 13864776, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133626, 14049810, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133634, 13761244, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133642, 13682278, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133650, 14305212, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133658, 14274646, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133673, 12809180, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133688, 12038314, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133703, 13008448, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133718, 12209682, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133733, 14765616, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.913  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 133748, 14751950, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:32.914  4493  4626 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+12-06 02:24:33.674  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:24:33.674  4493  4493 I ImeTracker: com.mtgscanner:cf464a6d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-06 02:24:33.675  4493  4493 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-06 02:24:33.682  4493  4493 I ImeTracker: com.mtgscanner:71564d5f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-06 02:24:33.682  4493  4493 D InsetsController: show(ime(), fromIme=false)
+12-06 02:24:33.683  4493  4493 I ImeTracker: com.mtgscanner:71564d5f: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-06 02:24:34.087  4493  4493 I ImeTracker: com.mtgscanner:cf464a6d: onShown
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134081, 14417954, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134096, 16074388, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134111, 15794622, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134133, 16134456, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134155, 15395190, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134170, 17370424, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134185, 16031458, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134200, 17975692, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134215, 13743926, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134230, 12935460, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134245, 13346094, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.149  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134260, 15281728, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134275, 13679962, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134290, 13443196, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134305, 14345430, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134320, 16806564, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134335, 14436298, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134350, 13085532, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 134365, 15143166, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.mtgscanner>
+12-06 02:24:34.150  4493  4626 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-80 - not enough time since last trigger
+12-06 02:24:36.771  4493  4493 I ImeTracker: com.mtgscanner:40c059f7: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+12-06 02:24:36.772  4493  4493 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@9286218
+12-06 02:24:36.773  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:36.773  4493  4493 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-06 02:24:37.139  4493  4493 I ImeTracker: system_server:11b201de: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-06 02:24:37.173  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135483, 13902808, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.173  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135491, 14852842, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.173  4493  4493 W FrameTracker: Missed App frame:UNKNOWN: 3, 135499, 18680776, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.173  4493  4493 W FrameTracker: Missed SF frame:UNKNOWN: 3, 135499, 18680776, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed App frame:UNKNOWN: 3, 135506, 90776110, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed SF frame:UNKNOWN: 3, 135506, 90776110, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135514, 79244844, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135521, 82633978, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135529, 31093714, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135537, 30927248, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.174  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135545, 29758682, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135553, 29243316, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135568, 29487350, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135583, 29847984, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135598, 29802918, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135613, 28989852, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135628, 33902586, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.175  4493  4493 W FrameTracker: Missed SF frame:JANK_COMPOSER, 135643, 33770620, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.mtgscanner>
+12-06 02:24:37.179  4493  4626 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+12-06 02:24:46.905  4857  4857 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:24:46.906  4857  4857 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:24:50.092  4493  4557 I SQLiteConnection: Long db operation: /data/user/0/com.mtgscanner/databases/mtg-scanner.db
+12-06 02:24:50.872  4493  4499 I com.mtgscanner: Background concurrent mark compact GC freed 39MB AllocSpace bytes, 0(0B) LOS objects, 31% free, 51MB/75MB, paused 4.202ms,1.959ms total 139.806ms
+12-06 02:24:51.152  4493  4499 I com.mtgscanner: Background concurrent mark compact GC freed 47MB AllocSpace bytes, 0(0B) LOS objects, 28% free, 60MB/84MB, paused 6.216ms,2.184ms total 181.730ms
+12-06 02:24:51.461  4493  4499 I com.mtgscanner: Background concurrent mark compact GC freed 53MB AllocSpace bytes, 0(0B) LOS objects, 26% free, 67MB/91MB, paused 6.754ms,1.484ms total 215.332ms
+12-06 02:24:51.503  4493  4493 I Choreographer: Skipped 82 frames!  The application may be doing too much work on its main thread.
+12-06 02:24:51.525  4493  4561 I HWUI    : Davey! duration=1376ms; Flags=0, FrameTimelineVsyncId=139372, IntendedVsync=563467031092, Vsync=564833697704, InputEventId=0, HandleInputStart=564836317200, AnimationStart=564836498100, PerformTraversalsStart=564837498500, DrawStart=564837580300, FrameDeadline=563517031090, FrameStartTime=564835784400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=564838056900, SyncStart=564838226300, IssueDrawCommandsStart=564838284600, SwapBuffers=564838818200, FrameCompleted=564843437100, DequeueBufferDuration=22300, QueueBufferDuration=204500, GpuCompleted=564843308600, SwapBuffersCompleted=564843437100, DisplayPresentTime=0, CommandSubmissionCompleted=564838818200, 
+12-06 02:24:51.552  4493  4498 I com.mtgscanner: Compiler allocated 4580KB to compile void com.mtgscanner.ui.decks.DecksScreenKt.DeckCard(com.mtgscanner.ui.decks.DeckOverview, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, androidx.compose.ui.Modifier, androidx.compose.runtime.Composer, int, int)
+12-06 02:24:51.764  4493  4493 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:24:51.765  4493  4493 I ImeTracker: com.mtgscanner:6f32b44: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-06 02:24:51.765  4493  4493 I ImeTracker: com.mtgscanner:6f32b44: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:24:52.263  4493  4536 W HWUI    : Image decoding logging dropped!
+12-06 02:24:52.298  4873  4873 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:24:52.298  4873  4873 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:24:55.604  4881  4881 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:24:55.604  4881  4881 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:27:07.213  4920  4920 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:27:07.214  4920  4920 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:27:11.994  4945  4945 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:27:11.994  4945  4945 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:27:12.426  4985  4985 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:27:12.448  4985  4985 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:27:12.448  4985  4985 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:27:12.448  4985  4985 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:27:12.517  4985  4985 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:27:12.584  4985  4985 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:27:12.585  4985  4985 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:27:12.942  4985  4985 D nativeloader: Configuring clns-9 for other apk /data/app/~~9GNny4rlAA0_tUAWszJIsA==/com.mtgscanner-AZ7JDHAevyc2TjslhUqN3w==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~9GNny4rlAA0_tUAWszJIsA==/com.mtgscanner-AZ7JDHAevyc2TjslhUqN3w==/lib/x86_64:/data/app/~~9GNny4rlAA0_tUAWszJIsA==/com.mtgscanner-AZ7JDHAevyc2TjslhUqN3w==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:27:12.949  4985  4985 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:27:12.953  4985  4985 V GraphicsEnvironment: Currently set values for:
+12-06 02:27:12.953  4985  4985 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:27:12.953  4985  4985 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:27:12.953  4985  4985 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:27:12.953  4985  4985 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:27:12.954  4985  4985 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:27:12.954  4985  4985 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:27:13.028  4985  4985 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:27:13.131  4985  4985 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:27:13.139  4985  5002 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:27:13.142  4985  5002 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:27:13.163  4985  5002 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:27:13.274  4985  5005 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-06 02:27:13.276  4985  4985 I com.mtgscanner: AssetManager2(0x7a512806d898) locale list changing from [] to [en-US]
+12-06 02:27:13.295  4985  5002 W JobInfo : Requested important-while-foreground flag for job80 is ignored and takes no effect
+12-06 02:27:13.296  4985  5002 D WM-SystemJobScheduler: Scheduling work ID 6a091d56-8a33-4f07-8501-486475bc8bd7 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 80
+12-06 02:27:13.301  4985  5002 D WM-GreedyScheduler: Starting tracking for 6a091d56-8a33-4f07-8501-486475bc8bd7
+12-06 02:27:13.309  4985  5002 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-06 02:27:13.314  4985  5005 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 02:27:13.314  4985  5005 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 02:27:13.318  4985  5002 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+12-06 02:27:13.322  4985  5005 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:27:13.322  4985  4985 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+12-06 02:27:13.323  4985  4985 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 02:27:13.325  4985  5007 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-06 02:27:13.325  4985  5007 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-06 02:27:13.325  4985  5007 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-06 02:27:13.329  4985  5002 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0)
+12-06 02:27:13.337  4985  5002 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0)
+12-06 02:27:13.397  4985  4985 W HWUI    : Unknown dataspace 0
+12-06 02:27:13.408  4985  4985 D WM-WorkerWrapper: Starting work for com.mtgscanner.data.sync.CardDataSyncWorker
+12-06 02:27:13.415  4985  5003 I WM-Processor: Moving WorkSpec (6a091d56-8a33-4f07-8501-486475bc8bd7) to the foreground
+12-06 02:27:13.742  4985  4990 I com.mtgscanner: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-06 02:27:14.728  4985  4985 I com.mtgscanner: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-06 02:27:14.730  4985  4985 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0)
+12-06 02:27:14.733  4985  4985 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:27:14.733  4985  5012 D WM-Processor: Work WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0) is already enqueued for processing
+12-06 02:27:14.734  4985  4985 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 6a091d56-8a33-4f07-8501-486475bc8bd7, notificationType :1)
+12-06 02:27:14.738  4985  4985 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 6a091d56-8a33-4f07-8501-486475bc8bd7, notificationType :1)
+12-06 02:27:14.742  4985  4997 I HWUI    : Davey! duration=1333ms; Flags=1, FrameTimelineVsyncId=140524, IntendedVsync=706733692028, Vsync=706733692028, InputEventId=0, HandleInputStart=706742419600, AnimationStart=706742459400, PerformTraversalsStart=706742480600, DrawStart=707717399500, FrameDeadline=706750358694, FrameStartTime=706742410100, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=707738300800, SyncStart=707738674400, IssueDrawCommandsStart=707738800700, SwapBuffers=708005883100, FrameCompleted=708067813700, DequeueBufferDuration=30500, QueueBufferDuration=289500, GpuCompleted=708067813700, SwapBuffersCompleted=708059397600, DisplayPresentTime=0, CommandSubmissionCompleted=708005883100, 
+12-06 02:27:14.743  4985  5003 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-06 02:27:14.766  4985  4985 I Choreographer: Skipped 75 frames!  The application may be doing too much work on its main thread.
+12-06 02:27:14.885  4985  4985 W HWUI    : Image decoding logging dropped!
+12-06 02:27:14.936  4985  5002 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=6a091d56-8a33-4f07-8501-486475bc8bd7, class=com.mtgscanner.data.sync.CardDataSyncWorker, tags={ com.mtgscanner.data.sync.CardDataSyncWorker } ]
+12-06 02:27:14.942  4985  5002 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver disabled
+12-06 02:27:15.021  4985  4985 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:27:15.021  4985  4985 I ImeTracker: com.mtgscanner:c5611c25: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:27:15.025  4985  4996 I HWUI    : Davey! duration=1501ms; Flags=0, FrameTimelineVsyncId=140546, IntendedVsync=706833692024, Vsync=708083691974, InputEventId=0, HandleInputStart=708099332500, AnimationStart=708099347900, PerformTraversalsStart=708159429100, DrawStart=708197481400, FrameDeadline=708100358640, FrameStartTime=708099060400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=708226029200, SyncStart=708228154100, IssueDrawCommandsStart=708228292900, SwapBuffers=708326989100, FrameCompleted=708337151000, DequeueBufferDuration=21000, QueueBufferDuration=292600, GpuCompleted=708337051200, SwapBuffersCompleted=708337151000, DisplayPresentTime=0, CommandSubmissionCompleted=708326989100, 
+12-06 02:27:15.036  4985  4985 D WM-Processor: Processor 6a091d56-8a33-4f07-8501-486475bc8bd7 executed; reschedule = false
+12-06 02:27:15.037  4985  4985 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0)
+12-06 02:27:15.038  4985  4985 D WM-SystemJobService: 6a091d56-8a33-4f07-8501-486475bc8bd7 executed on JobScheduler
+12-06 02:27:15.039  4985  4985 D WM-SystemFgDispatcher: Removing Notification (id: 41, workSpecId: WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0), notificationType: 1
+12-06 02:27:15.054  4985  5002 D WM-SystemJobScheduler: Cancelling work ID 6a091d56-8a33-4f07-8501-486475bc8bd7, Job ID 80
+12-06 02:27:15.061  4985  5002 D WM-GreedyScheduler: Cancelling work ID 6a091d56-8a33-4f07-8501-486475bc8bd7
+12-06 02:27:15.069  4985  5002 D WM-WorkConstraintsTrack: NetworkRequestConstraintController unregister shared callback
+12-06 02:27:15.698  4985  4985 I WM-SystemFgDispatcher: Stopping foreground service
+12-06 02:27:15.698  4985  4985 D WM-SystemFgService: Shutting down.
+12-06 02:27:15.705  4985  4998 I HWUI    : Davey! duration=773ms; Flags=0, FrameTimelineVsyncId=140715, IntendedVsync=708250358634, Vsync=708350358630, InputEventId=0, HandleInputStart=708355975000, AnimationStart=708355996500, PerformTraversalsStart=708357718400, DrawStart=708357824700, FrameDeadline=708383691962, FrameStartTime=708355860800, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=708365347800, SyncStart=708365585000, IssueDrawCommandsStart=708365677400, SwapBuffers=708988196200, FrameCompleted=709024497100, DequeueBufferDuration=20800, QueueBufferDuration=428100, GpuCompleted=709024265000, SwapBuffersCompleted=709024497100, DisplayPresentTime=0, CommandSubmissionCompleted=708988196200, 
+12-06 02:27:15.707  4985  4985 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-06 02:27:15.822  4985  4985 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=6a091d56-8a33-4f07-8501-486475bc8bd7, generation=0)
+12-06 02:27:15.909  4985  4998 I HWUI    : Davey! duration=845ms; Flags=0, FrameTimelineVsyncId=140814, IntendedVsync=708383691962, Vsync=709033691936, InputEventId=0, HandleInputStart=709040205600, AnimationStart=709040225100, PerformTraversalsStart=709112329500, DrawStart=709112390900, FrameDeadline=709083691934, FrameStartTime=709039926000, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=709154746900, SyncStart=709154876600, IssueDrawCommandsStart=709154968300, SwapBuffers=709164453200, FrameCompleted=709229655600, DequeueBufferDuration=320200, QueueBufferDuration=180200, GpuCompleted=709229261300, SwapBuffersCompleted=709229655600, DisplayPresentTime=0, CommandSubmissionCompleted=709164453200, 
+12-06 02:27:15.954  4985  5003 W com.mtgscanner: Long monitor contention with owner DefaultDispatcher-worker-1 (5002) at void coil.disk.DiskLruCache.initialize()(DiskLruCache.kt:184) waiters=0 in coil.disk.DiskLruCache$Snapshot coil.disk.DiskLruCache.get(java.lang.String) for 140ms
+12-06 02:27:16.086  4985  5031 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:27:16.107  4985  5002 W HWUI    : Image decoding logging dropped!
+12-06 02:27:16.108  4985  5003 W HWUI    : Image decoding logging dropped!
+12-06 02:27:16.114  4985  5025 W HWUI    : Image decoding logging dropped!
+12-06 02:27:16.864  4985  5025 W HWUI    : Image decoding logging dropped!
+12-06 02:27:16.879  4985  5025 W HWUI    : Image decoding logging dropped!
+12-06 02:27:16.895  4985  5025 W HWUI    : Image decoding logging dropped!
+12-06 02:27:19.026  4985  5044 D ProfileInstaller: Installing profile for com.mtgscanner
+12-06 02:27:23.687  5047  5047 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:27:23.688  5047  5047 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:27:25.980  4985  5025 W HWUI    : Image decoding logging dropped!
+12-06 02:27:25.981  4985  5002 W HWUI    : Image decoding logging dropped!
+12-06 02:27:25.982  4985  5003 W HWUI    : Image decoding logging dropped!
+12-06 02:27:33.009  4985  5003 W HWUI    : Image decoding logging dropped!
+12-06 02:27:33.018  4985  5003 W HWUI    : Image decoding logging dropped!
+12-06 02:27:33.046  4985  4985 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:27:33.046  4985  4985 I ImeTracker: com.mtgscanner:c21a9a1e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:27:35.105  4985  4985 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@19fa21c
+12-06 02:27:35.156  4985  4985 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:27:35.156  4985  4985 I ImeTracker: com.mtgscanner:6735054: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:27:40.761  4985  4985 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:27:40.761  4985  4985 I ImeTracker: com.mtgscanner:e75b43de: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:27:47.720  4985  4985 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@3bc5706
+12-06 02:27:47.823  4985  4985 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:27:47.824  4985  4985 I ImeTracker: com.mtgscanner:64554010: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:27:49.849  5098  5098 D sqlite3 : u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-06 02:27:49.849  5098  5098 D sqlite3 : I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-06 02:29:38.753  4985  4985 D ActivityThread: Package [com.mtgscanner.test] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-06 02:30:16.997  5204  5204 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:30:17.032  5204  5204 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:30:17.033  5204  5204 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:30:17.033  5204  5204 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:30:17.044  5204  5204 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:30:17.147  5204  5204 W ActivityThread: Package uses different ABI(s) than its instrumentation: package[com.mtgscanner]: x86_64, null instrumentation[com.mtgscanner.test]: null, null
+12-06 02:30:17.152  5204  5204 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:30:17.152  5204  5204 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:30:17.527  5204  5204 D nativeloader: Configuring clns-9 for other apk /data/app/~~ZGqcsmmY6ZbjKtUEwBh7Og==/com.mtgscanner.test-wiPV92sMJ-hMN0Dx5uczSg==/base.apk:/data/app/~~HMltTHG752FJqdB5g3B89w==/com.mtgscanner-gjazOB7eg_cRD8ahZ_qL0Q==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~ZGqcsmmY6ZbjKtUEwBh7Og==/com.mtgscanner.test-wiPV92sMJ-hMN0Dx5uczSg==/lib/x86_64:/data/app/~~HMltTHG752FJqdB5g3B89w==/com.mtgscanner-gjazOB7eg_cRD8ahZ_qL0Q==/lib/x86_64:/data/app/~~ZGqcsmmY6ZbjKtUEwBh7Og==/com.mtgscanner.test-wiPV92sMJ-hMN0Dx5uczSg==/base.apk!/lib/x86_64:/data/app/~~HMltTHG752FJqdB5g3B89w==/com.mtgscanner-gjazOB7eg_cRD8ahZ_qL0Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:30:17.531  5204  5204 I com.mtgscanner: AssetManager2(0x7a51280632f8) locale list changing from [] to [en-US]
+12-06 02:30:17.534  5204  5204 V GraphicsEnvironment: Currently set values for:
+12-06 02:30:17.535  5204  5204 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:30:17.535  5204  5204 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:30:17.535  5204  5204 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:30:17.535  5204  5204 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:30:17.535  5204  5204 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:30:17.535  5204  5204 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:30:17.798  5204  5204 I com.mtgscanner: AssetManager2(0x7a512806f198) locale list changing from [] to [en-US]
+12-06 02:30:17.807  5204  5204 I AndroidJUnitRunner: newApplication com.mtgscanner.MtgScannerApp
+12-06 02:30:17.875  5204  5204 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:30:17.973  5204  5204 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:30:17.981  5204  5219 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:30:17.983  5204  5219 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:30:18.001  5204  5204 I AndroidJUnitRunner: onCreate Bundle[mParcelledData.dataSize=208]
+12-06 02:30:18.002  5204  5219 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:30:18.003  5204  5204 D AndroidJUnitRunner: Use the raw file system for managing file I/O.
+12-06 02:30:18.018  5204  5204 V TestEventClient: No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+12-06 02:30:18.019  5204  5221 D AndroidJUnitRunner: onStart is called.
+12-06 02:30:18.117  5204  5221 I InstrConnection: Could not send broadcast or register receiver (isolatedProcess?)
+12-06 02:30:18.138  5204  5219 W JobInfo : Requested important-while-foreground flag for job81 is ignored and takes no effect
+12-06 02:30:18.139  5204  5219 D WM-SystemJobScheduler: Scheduling work ID 11953c1c-2804-4b83-8788-f4b4dda7aea6 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 81
+12-06 02:30:18.145  5204  5219 D WM-GreedyScheduler: Starting tracking for 11953c1c-2804-4b83-8788-f4b4dda7aea6
+12-06 02:30:18.149  5204  5204 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0)
+12-06 02:30:18.154  5204  5221 I TestRunner: run started: 11 tests
+12-06 02:30:18.155  5204  5221 I TestRunner: started: copy_takesCardsAndSettings_noCopies(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.158  5204  5219 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0)
+12-06 02:30:18.167  5204  5204 D WM-WorkerWrapper: Starting work for com.mtgscanner.data.sync.CardDataSyncWorker
+12-06 02:30:18.168  5204  5219 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-06 02:30:18.175  5204  5219 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+12-06 02:30:18.178  5204  5225 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-06 02:30:18.178  5204  5225 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-06 02:30:18.178  5204  5225 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-06 02:30:18.180  5204  5219 I WM-Processor: Moving WorkSpec (11953c1c-2804-4b83-8788-f4b4dda7aea6) to the foreground
+12-06 02:30:18.190  5204  5204 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:30:18.192  5204  5219 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0)
+12-06 02:30:18.196  5204  5219 D WM-Processor: Work WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0) is already enqueued for processing
+12-06 02:30:18.196  5204  5204 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 11953c1c-2804-4b83-8788-f4b4dda7aea6, notificationType :1)
+12-06 02:30:18.197  5204  5219 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-06 02:30:18.199  5204  5204 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 11953c1c-2804-4b83-8788-f4b4dda7aea6, notificationType :1)
+12-06 02:30:18.216  5204  5221 I TestRunner: finished: copy_takesCardsAndSettings_noCopies(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.219  5204  5221 I TestRunner: started: assignCopiesToDeck_addsTheCardWhereNoSlotIsOpen_commanderKeepsOne(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.277  5204  5221 I TestRunner: finished: assignCopiesToDeck_addsTheCardWhereNoSlotIsOpen_commanderKeepsOne(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.278  5204  5221 I TestRunner: started: printingChange_releases_assignPrintingTakesOnlyThatPrinting(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.316  5204  5221 I TestRunner: finished: printingChange_releases_assignPrintingTakesOnlyThatPrinting(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.318  5204  5221 I TestRunner: started: addingDoesNotAssign_assignPrefersThePrinting_lowerReleases_unassignFrees(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.392  5204  5221 I TestRunner: finished: addingDoesNotAssign_assignPrefersThePrinting_lowerReleases_unassignFrees(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.394  5204  5221 I TestRunner: started: deckLosses_nameTheDecksHoldingARowsOrACollectionsCopies(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.408  5204  5221 I TestRunner: finished: deckLosses_nameTheDecksHoldingARowsOrACollectionsCopies(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.410  5204  5221 I TestRunner: started: aCopyIsInOneDeck_otherDeckSeesItElsewhere_andCanTakeIt(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.446  5204  5221 I TestRunner: finished: aCopyIsInOneDeck_otherDeckSeesItElsewhere_andCanTakeIt(com.mtgscanner.data.repository.DeckAllocationTest)
+12-06 02:30:18.447  5204  5221 I TestRunner: started: v6To7_addsSetsAndColumns_forcesReimport(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.584  5204  5221 I TestRunner: finished: v6To7_addsSetsAndColumns_forcesReimport(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.586  5204  5221 I TestRunner: started: v5To6_addsRuleColumns_cleansNameLookup(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.668  5204  5221 I TestRunner: finished: v5To6_addsRuleColumns_cleansNameLookup(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.670  5204  5221 I TestRunner: started: v7To8_addsStatColumns_forcesReimport(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.744  5204  5221 I TestRunner: finished: v7To8_addsStatColumns_forcesReimport(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.747  5204  5221 I TestRunner: started: v4To5_keepsHoldings_addsEmptyArtist(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.811  5204  5221 I TestRunner: finished: v4To5_keepsHoldings_addsEmptyArtist(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.813  5204  5221 I TestRunner: started: v8To9_addsDeckFieldsHistoryAndCurrency_resyncsSets(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.891  5204  5221 I TestRunner: finished: v8To9_addsDeckFieldsHistoryAndCurrency_resyncsSets(com.mtgscanner.data.local.MigrationTest)
+12-06 02:30:18.893  5204  5221 I TestRunner: run finished: 11 tests, 0 failed, 0 ignored
+12-06 02:30:23.150  5251  5251 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:30:23.177  5251  5251 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:30:23.178  5251  5251 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:30:23.178  5251  5251 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:30:23.189  5251  5251 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:30:23.232  5251  5251 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:30:23.232  5251  5251 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:30:23.589  5251  5251 D nativeloader: Configuring clns-9 for other apk /data/app/~~HMltTHG752FJqdB5g3B89w==/com.mtgscanner-gjazOB7eg_cRD8ahZ_qL0Q==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~HMltTHG752FJqdB5g3B89w==/com.mtgscanner-gjazOB7eg_cRD8ahZ_qL0Q==/lib/x86_64:/data/app/~~HMltTHG752FJqdB5g3B89w==/com.mtgscanner-gjazOB7eg_cRD8ahZ_qL0Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:30:23.595  5251  5251 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment: Currently set values for:
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:30:23.600  5251  5251 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:30:23.671  5251  5251 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:30:23.768  5251  5251 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:30:23.775  5251  5268 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:30:23.778  5251  5268 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:30:23.799  5251  5268 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:30:23.815  5251  5268 D WM-SystemJobScheduler: Reconciling jobs
+12-06 02:30:23.831  5251  5268 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+12-06 02:30:23.843  5251  5268 D WM-SystemJobScheduler: Scheduling work ID 11953c1c-2804-4b83-8788-f4b4dda7aea6 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 81
+12-06 02:30:23.898  5251  5251 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x9000030 pkg=com.mtgscanner cmp=com.mtgscanner/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
+12-06 02:30:23.902  5251  5271 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-06 02:30:23.902  5251  5251 I com.mtgscanner: AssetManager2(0x7a512806b318) locale list changing from [] to [en-US]
+12-06 02:30:23.933  5251  5271 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 02:30:23.934  5251  5271 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 02:30:23.939  5251  5271 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:30:23.943  5251  5251 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+12-06 02:30:23.944  5251  5251 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 02:30:24.020  5251  5251 W HWUI    : Unknown dataspace 0
+12-06 02:30:24.295  5251  5256 I com.mtgscanner: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-06 02:30:25.288  5251  5251 I com.mtgscanner: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-06 02:30:25.311  5251  5261 I HWUI    : Davey! duration=1268ms; Flags=1, FrameTimelineVsyncId=143932, IntendedVsync=897367017736, Vsync=897367017736, InputEventId=0, HandleInputStart=897368729900, AnimationStart=897368837300, PerformTraversalsStart=897368859500, DrawStart=898276572400, FrameDeadline=897383684402, FrameStartTime=897368720400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=898295103600, SyncStart=898295328700, IssueDrawCommandsStart=898295408600, SwapBuffers=898562531400, FrameCompleted=898635649000, DequeueBufferDuration=21100, QueueBufferDuration=246800, GpuCompleted=898635649000, SwapBuffersCompleted=898618647700, DisplayPresentTime=3659221942534152, CommandSubmissionCompleted=898562531400, 
+12-06 02:30:25.314  5251  5251 I Choreographer: Skipped 70 frames!  The application may be doing too much work on its main thread.
+12-06 02:30:25.430  5251  5251 W HWUI    : Image decoding logging dropped!
+12-06 02:30:25.577  5251  5261 I HWUI    : Davey! duration=1433ms; Flags=0, FrameTimelineVsyncId=143954, IntendedVsync=897467017732, Vsync=898633684352, InputEventId=0, HandleInputStart=898647031100, AnimationStart=898647046500, PerformTraversalsStart=898710330500, DrawStart=898744159800, FrameDeadline=898667017684, FrameStartTime=898646773900, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=898775829600, SyncStart=898776089600, IssueDrawCommandsStart=898776758300, SwapBuffers=898871300500, FrameCompleted=898900427300, DequeueBufferDuration=54400, QueueBufferDuration=485800, GpuCompleted=898900427300, SwapBuffersCompleted=898886918400, DisplayPresentTime=506807386229, CommandSubmissionCompleted=898871300500, 
+12-06 02:30:26.290  5251  5251 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:30:26.291  5251  5251 I ImeTracker: com.mtgscanner:26bb5933: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:30:26.294  5251  5251 I Choreographer: Skipped 42 frames!  The application may be doing too much work on its main thread.
+12-06 02:30:26.304  5251  5261 I HWUI    : Davey! duration=815ms; Flags=0, FrameTimelineVsyncId=144108, IntendedVsync=898800351012, Vsync=898883684342, InputEventId=0, HandleInputStart=898899271900, AnimationStart=898899291500, PerformTraversalsStart=898901535800, DrawStart=898901586700, FrameDeadline=898950351006, FrameStartTime=898899259300, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=898904944900, SyncStart=898910936300, IssueDrawCommandsStart=898911026500, SwapBuffers=899583489900, FrameCompleted=899622321300, DequeueBufferDuration=22900, QueueBufferDuration=206500, GpuCompleted=899622199500, SwapBuffersCompleted=899622321300, DisplayPresentTime=91199279749792065, CommandSubmissionCompleted=899583489900, 
+12-06 02:30:26.510  5251  5261 I HWUI    : Davey! duration=917ms; Flags=0, FrameTimelineVsyncId=144184, IntendedVsync=898917017674, Vsync=899617017646, InputEventId=0, HandleInputStart=899627539000, AnimationStart=899627567700, PerformTraversalsStart=899713199300, DrawStart=899713271000, FrameDeadline=899667017644, FrameStartTime=899627111500, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=899759520000, SyncStart=899759762200, IssueDrawCommandsStart=899759885900, SwapBuffers=899770493200, FrameCompleted=899834740500, DequeueBufferDuration=20900, QueueBufferDuration=393600, GpuCompleted=899834740500, SwapBuffersCompleted=899829674800, DisplayPresentTime=146087737739772420, CommandSubmissionCompleted=899770493200, 
+12-06 02:30:26.643  5251  5288 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:30:26.662  5251  5287 W HWUI    : Image decoding logging dropped!
+12-06 02:30:26.664  5251  5268 W HWUI    : Image decoding logging dropped!
+12-06 02:30:26.676  5251  5269 W HWUI    : Image decoding logging dropped!
+12-06 02:30:27.762  5251  5269 W HWUI    : Image decoding logging dropped!
+12-06 02:30:27.770  5251  5269 W HWUI    : Image decoding logging dropped!
+12-06 02:30:27.788  5251  5269 W HWUI    : Image decoding logging dropped!
+12-06 02:30:29.632  5251  5296 D ProfileInstaller: Installing profile for com.mtgscanner
+12-06 02:30:31.329  5251  5251 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:30:31.329  5251  5251 I ImeTracker: com.mtgscanner:663938f3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:30:37.880  5251  5257 I com.mtgscanner: Background concurrent mark compact GC freed 8562KB AllocSpace bytes, 16(320KB) LOS objects, 49% free, 8047KB/15MB, paused 6.164ms,3.969ms total 94.683ms
+12-06 02:30:38.054  5251  5251 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@79d9a24
+12-06 02:30:38.275  5251  5251 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:30:38.275  5251  5251 I ImeTracker: com.mtgscanner:347881b1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:30:38.380  5251  5269 W HWUI    : Image decoding logging dropped!
+12-06 02:30:38.381  5251  5287 W HWUI    : Image decoding logging dropped!
+12-06 02:30:38.382  5251  5268 W HWUI    : Image decoding logging dropped!
+12-06 02:31:18.114  5251  5251 D WM-DelayedWorkTracker: Scheduling work 11953c1c-2804-4b83-8788-f4b4dda7aea6
+12-06 02:31:18.114  5251  5251 D WM-GreedyScheduler: Starting tracking for 11953c1c-2804-4b83-8788-f4b4dda7aea6
+12-06 02:31:18.119  5251  5268 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-06 02:31:18.122  5251  5285 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-06 02:31:18.122  5251  5285 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-06 02:31:18.122  5251  5285 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-06 02:31:18.123  5251  5269 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0)
+12-06 02:31:18.130  5251  5269 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0)
+12-06 02:31:18.136  5251  5251 D WM-WorkerWrapper: Starting work for com.mtgscanner.data.sync.CardDataSyncWorker
+12-06 02:31:18.140  5251  5268 I WM-Processor: Moving WorkSpec (11953c1c-2804-4b83-8788-f4b4dda7aea6) to the foreground
+12-06 02:31:18.150  5251  5251 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:31:18.150  5251  5251 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 11953c1c-2804-4b83-8788-f4b4dda7aea6, notificationType :1)
+12-06 02:31:18.151  5251  5287 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-06 02:31:18.153  5251  5251 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: 11953c1c-2804-4b83-8788-f4b4dda7aea6, notificationType :1)
+12-06 02:31:19.106  5251  5268 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=11953c1c-2804-4b83-8788-f4b4dda7aea6, class=com.mtgscanner.data.sync.CardDataSyncWorker, tags={ com.mtgscanner.data.sync.CardDataSyncWorker } ]
+12-06 02:31:19.111  5251  5251 D WM-Processor: Processor 11953c1c-2804-4b83-8788-f4b4dda7aea6 executed; reschedule = false
+12-06 02:31:19.112  5251  5251 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0)
+12-06 02:31:19.112  5251  5286 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver disabled
+12-06 02:31:19.113  5251  5251 D WM-SystemFgDispatcher: Removing Notification (id: 41, workSpecId: WorkGenerationalId(workSpecId=11953c1c-2804-4b83-8788-f4b4dda7aea6, generation=0), notificationType: 1
+12-06 02:31:19.114  5251  5251 I WM-SystemFgDispatcher: Stopping foreground service
+12-06 02:31:19.114  5251  5251 D WM-SystemFgService: Shutting down.
+12-06 02:31:19.115  5251  5286 D WM-SystemJobScheduler: Cancelling work ID 11953c1c-2804-4b83-8788-f4b4dda7aea6, Job ID 81
+12-06 02:31:19.125  5251  5286 D WM-GreedyScheduler: Cancelling work ID 11953c1c-2804-4b83-8788-f4b4dda7aea6
+12-06 02:31:19.130  5251  5268 D WM-WorkConstraintsTrack: NetworkRequestConstraintController unregister shared callback
+12-06 02:32:45.174  5417  5417 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:32:45.209  5417  5417 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:32:45.209  5417  5417 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:32:45.209  5417  5417 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:32:45.215  5417  5417 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:32:45.373  5417  5417 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:32:45.373  5417  5417 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:32:45.855  5417  5417 D nativeloader: Configuring clns-9 for other apk /data/app/~~yuwflDUotCY_jj31nDN0Hg==/com.mtgscanner-kP6MWks0nzzTI_6N-hEU-w==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~yuwflDUotCY_jj31nDN0Hg==/com.mtgscanner-kP6MWks0nzzTI_6N-hEU-w==/lib/x86_64:/data/app/~~yuwflDUotCY_jj31nDN0Hg==/com.mtgscanner-kP6MWks0nzzTI_6N-hEU-w==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:32:45.860  5417  5417 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:32:45.864  5417  5417 V GraphicsEnvironment: Currently set values for:
+12-06 02:32:45.864  5417  5417 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:32:45.865  5417  5417 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:32:45.865  5417  5417 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:32:45.865  5417  5417 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:32:45.865  5417  5417 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:32:45.865  5417  5417 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:32:45.943  5417  5417 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:32:46.045  5417  5417 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:32:46.056  5417  5454 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:32:46.058  5417  5454 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:32:46.078  5417  5454 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:32:46.189  5417  5457 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-06 02:32:46.189  5417  5417 I com.mtgscanner: AssetManager2(0x7a512806a698) locale list changing from [] to [en-US]
+12-06 02:32:46.210  5417  5455 W JobInfo : Requested important-while-foreground flag for job82 is ignored and takes no effect
+12-06 02:32:46.211  5417  5455 D WM-SystemJobScheduler: Scheduling work ID a1789e18-bb1c-4258-9221-eac86c5b3016 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 82
+12-06 02:32:46.217  5417  5455 D WM-GreedyScheduler: Starting tracking for a1789e18-bb1c-4258-9221-eac86c5b3016
+12-06 02:32:46.230  5417  5457 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 02:32:46.231  5417  5459 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-06 02:32:46.232  5417  5457 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 02:32:46.238  5417  5417 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+12-06 02:32:46.239  5417  5455 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+12-06 02:32:46.239  5417  5417 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 02:32:46.243  5417  5461 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-06 02:32:46.244  5417  5457 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:32:46.247  5417  5461 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-06 02:32:46.247  5417  5461 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-06 02:32:46.250  5417  5455 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=a1789e18-bb1c-4258-9221-eac86c5b3016, generation=0)
+12-06 02:32:46.259  5417  5455 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=a1789e18-bb1c-4258-9221-eac86c5b3016, generation=0)
+12-06 02:32:46.321  5417  5417 W HWUI    : Unknown dataspace 0
+12-06 02:32:46.334  5417  5417 D WM-WorkerWrapper: Starting work for com.mtgscanner.data.sync.CardDataSyncWorker
+12-06 02:32:46.344  5417  5460 I WM-Processor: Moving WorkSpec (a1789e18-bb1c-4258-9221-eac86c5b3016) to the foreground
+12-06 02:32:46.664  5417  5421 I com.mtgscanner: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-06 02:32:47.697  5417  5417 I com.mtgscanner: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-06 02:32:47.701  5417  5417 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=a1789e18-bb1c-4258-9221-eac86c5b3016, generation=0)
+12-06 02:32:47.704  5417  5417 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:32:47.704  5417  5417 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: a1789e18-bb1c-4258-9221-eac86c5b3016, notificationType :1)
+12-06 02:32:47.705  5417  5445 I HWUI    : Davey! duration=1361ms; Flags=1, FrameTimelineVsyncId=147475, IntendedVsync=1039667012044, Vsync=1039667012044, InputEventId=0, HandleInputStart=1039668688000, AnimationStart=1039668702500, PerformTraversalsStart=1039668724000, DrawStart=1040659901800, FrameDeadline=1039683678710, FrameStartTime=1039668677900, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1040679653300, SyncStart=1040679890600, IssueDrawCommandsStart=1040680019300, SwapBuffers=1040958813200, FrameCompleted=1041028529800, DequeueBufferDuration=68100, QueueBufferDuration=11719200, GpuCompleted=1041028371200, SwapBuffersCompleted=1041028529800, DisplayPresentTime=0, CommandSubmissionCompleted=1040958813200, 
+12-06 02:32:47.707  5417  5460 D WM-Processor: Work WorkGenerationalId(workSpecId=a1789e18-bb1c-4258-9221-eac86c5b3016, generation=0) is already enqueued for processing
+12-06 02:32:47.709  5417  5460 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-06 02:32:47.709  5417  5417 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: a1789e18-bb1c-4258-9221-eac86c5b3016, notificationType :1)
+12-06 02:32:47.735  5417  5417 I Choreographer: Skipped 78 frames!  The application may be doing too much work on its main thread.
+12-06 02:32:47.816  5417  5454 W BulkSync: Set list sync failed
+12-06 02:32:47.816  5417  5454 W BulkSync: java.lang.IllegalStateException: A migration from 9 to 8 was required but not found. Please provide the necessary Migration path via RoomDatabase.Builder.addMigration(...) or allow for destructive migrations via one of the RoomDatabase.Builder.fallbackToDestructiveMigration* functions.
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.BaseRoomConnectionManager.onMigrate(RoomConnectionManager.kt:224)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.RoomConnectionManager$SupportOpenHelperCallback.onUpgrade(RoomConnectionManager.android.kt:165)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.RoomConnectionManager$SupportOpenHelperCallback.onDowngrade(RoomConnectionManager.android.kt:173)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.onDowngrade(FrameworkSQLiteOpenHelper.android.kt:269)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:435)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at android.database.sqlite.SQLiteOpenHelper.getWritableDatabase(SQLiteOpenHelper.java:336)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.getWritableOrReadableDatabase(FrameworkSQLiteOpenHelper.android.kt:224)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.innerGetDatabase(FrameworkSQLiteOpenHelper.android.kt:180)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.getSupportDatabase(FrameworkSQLiteOpenHelper.android.kt:141)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper.getWritableDatabase(FrameworkSQLiteOpenHelper.android.kt:96)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.driver.SupportSQLiteDriver.open(SupportSQLiteDriver.android.kt:57)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.sqlite.driver.SupportSQLiteDriver.open(SupportSQLiteDriver.android.kt:33)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.coroutines.PassthroughConnectionPool.connection$lambda$0(PassthroughConnectionPool.kt:47)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.coroutines.PassthroughConnectionPool$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at kotlin.SynchronizedLazyImpl.getValue(LazyJVM.kt:86)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.coroutines.PassthroughConnectionPool.useConnection(PassthroughConnectionPool.kt:58)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.RoomConnectionManager.useConnection(RoomConnectionManager.android.kt:138)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.RoomDatabase.useConnection(RoomDatabase.android.kt:620)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at androidx.room.util.DBUtil__DBUtil_androidKt$performSuspending$$inlined$compatCoroutineExecute$DBUtil__DBUtil_androidKt$1.invokeSuspend(DBUtil.android.kt:261)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-06 02:32:47.816  5417  5454 W BulkSync: 	at java.lang.Thread.run(Thread.java:1119)
+12-06 02:32:47.845  5417  5417 W HWUI    : Image decoding logging dropped!
+12-06 02:32:47.986  5417  5417 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:32:47.986  5417  5417 I ImeTracker: com.mtgscanner:6491481: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:32:47.998  5417  5427 I HWUI    : Davey! duration=1550ms; Flags=0, FrameTimelineVsyncId=147497, IntendedVsync=1039767012040, Vsync=1041067011988, InputEventId=0, HandleInputStart=1041068895300, AnimationStart=1041068911700, PerformTraversalsStart=1041126276100, DrawStart=1041163100300, FrameDeadline=1041050345322, FrameStartTime=1041068414000, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1041184824900, SyncStart=1041184975800, IssueDrawCommandsStart=1041185170500, SwapBuffers=1041299973700, FrameCompleted=1041317628300, DequeueBufferDuration=20600, QueueBufferDuration=194800, GpuCompleted=1041317628300, SwapBuffersCompleted=1041314818400, DisplayPresentTime=0, CommandSubmissionCompleted=1041299973700, 
+12-06 02:32:48.718  5417  5417 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-06 02:32:48.727  5417  5427 I HWUI    : Davey! duration=839ms; Flags=0, FrameTimelineVsyncId=147659, IntendedVsync=1041200345316, Vsync=1041317011978, InputEventId=0, HandleInputStart=1041327065400, AnimationStart=1041327152100, PerformTraversalsStart=1041335605600, DrawStart=1041335682800, FrameDeadline=1041367011976, FrameStartTime=1041319428400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1041339099400, SyncStart=1041343721100, IssueDrawCommandsStart=1041343818700, SwapBuffers=1042007171900, FrameCompleted=1042044768800, DequeueBufferDuration=21800, QueueBufferDuration=221800, GpuCompleted=1042044656900, SwapBuffersCompleted=1042044768800, DisplayPresentTime=0, CommandSubmissionCompleted=1042007171900, 
+--------- beginning of crash
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: FATAL EXCEPTION: main
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: Process: com.mtgscanner, PID: 5417
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: java.lang.IllegalStateException: A migration from 9 to 8 was required but not found. Please provide the necessary Migration path via RoomDatabase.Builder.addMigration(...) or allow for destructive migrations via one of the RoomDatabase.Builder.fallbackToDestructiveMigration* functions.
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.BaseRoomConnectionManager.onMigrate(RoomConnectionManager.kt:224)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.RoomConnectionManager$SupportOpenHelperCallback.onUpgrade(RoomConnectionManager.android.kt:165)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.RoomConnectionManager$SupportOpenHelperCallback.onDowngrade(RoomConnectionManager.android.kt:173)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.onDowngrade(FrameworkSQLiteOpenHelper.android.kt:269)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:435)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getWritableDatabase(SQLiteOpenHelper.java:336)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.getWritableOrReadableDatabase(FrameworkSQLiteOpenHelper.android.kt:224)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.innerGetDatabase(FrameworkSQLiteOpenHelper.android.kt:180)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.getSupportDatabase(FrameworkSQLiteOpenHelper.android.kt:141)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper.getWritableDatabase(FrameworkSQLiteOpenHelper.android.kt:96)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.driver.SupportSQLiteDriver.open(SupportSQLiteDriver.android.kt:57)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.sqlite.driver.SupportSQLiteDriver.open(SupportSQLiteDriver.android.kt:33)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.coroutines.PassthroughConnectionPool.connection$lambda$0(PassthroughConnectionPool.kt:47)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.coroutines.PassthroughConnectionPool$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at kotlin.SynchronizedLazyImpl.getValue(LazyJVM.kt:86)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.coroutines.PassthroughConnectionPool.useConnection(PassthroughConnectionPool.kt:58)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.RoomConnectionManager.useConnection(RoomConnectionManager.android.kt:138)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.RoomDatabase.useConnection(RoomDatabase.android.kt:620)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.TriggerBasedInvalidationTracker.syncTriggers$room_runtime(InvalidationTracker.kt:306)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at androidx.room.TriggerBasedInvalidationTracker$createFlow$1$1.invokeSuspend(InvalidationTracker.kt:239)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1119)
+12-06 02:32:48.763  5417  5417 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@b9c445c, Dispatchers.Main.immediate]
+12-06 02:32:48.770  5417  5426 I HWUI    : Davey! duration=732ms; Flags=0, FrameTimelineVsyncId=147774, IntendedVsync=1041367011976, Vsync=1042050345282, InputEventId=0, HandleInputStart=1042051449400, AnimationStart=1042051468500, PerformTraversalsStart=1042058269800, DrawStart=1042058346900, FrameDeadline=1042083678614, FrameStartTime=1042050812000, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1042061870900, SyncStart=1042062043300, IssueDrawCommandsStart=1042062135200, SwapBuffers=1042063148200, FrameCompleted=1042099936600, DequeueBufferDuration=5249500, QueueBufferDuration=214900, GpuCompleted=1042094538300, SwapBuffersCompleted=1042099936600, DisplayPresentTime=0, CommandSubmissionCompleted=1042063148200, 
+12-06 02:32:48.773  5417  5417 I Process : Sending signal. PID: 5417 SIG: 9
+12-06 02:32:48.848  5484  5484 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:32:48.867  5484  5484 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:32:48.871  5484  5484 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:32:48.871  5484  5484 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:32:48.884  5484  5484 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:32:48.941  5484  5484 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:32:48.941  5484  5484 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:32:49.374  5484  5484 D nativeloader: Configuring clns-9 for other apk /data/app/~~yuwflDUotCY_jj31nDN0Hg==/com.mtgscanner-kP6MWks0nzzTI_6N-hEU-w==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~yuwflDUotCY_jj31nDN0Hg==/com.mtgscanner-kP6MWks0nzzTI_6N-hEU-w==/lib/x86_64:/data/app/~~yuwflDUotCY_jj31nDN0Hg==/com.mtgscanner-kP6MWks0nzzTI_6N-hEU-w==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:32:49.378  5484  5484 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment: Currently set values for:
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:32:49.381  5484  5484 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:32:49.476  5484  5484 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:32:49.631  5484  5484 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:32:49.662  5484  5516 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:32:49.674  5484  5516 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:32:49.711  5484  5516 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:32:49.813  5484  5516 D WM-ForceStopRunnable: Found unfinished work, scheduling it.
+12-06 02:32:49.827  5484  5516 D WM-SystemJobScheduler: Scheduling work ID a1789e18-bb1c-4258-9221-eac86c5b3016 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 82
+12-06 02:32:49.995  5484  5484 I WM-SystemFgDispatcher: Started foreground service Intent { act=ACTION_START_FOREGROUND xflg=0x4 cmp=com.mtgscanner/androidx.work.impl.foreground.SystemForegroundService (has extras) }
+12-06 02:32:49.996  5484  5484 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: a1789e18-bb1c-4258-9221-eac86c5b3016, notificationType :1)
+12-06 02:32:49.999  5484  5484 D WM-SystemFgDispatcher: Notifying with (id:41, workSpecId: a1789e18-bb1c-4258-9221-eac86c5b3016, notificationType :1)
+12-06 02:32:55.989  5484  5551 D ProfileInstaller: Installing profile for com.mtgscanner
+12-06 02:33:34.598  5678  5678 I com.mtgscanner: Late-enabling -Xcheck:jni
+12-06 02:33:34.614  5678  5678 I com.mtgscanner: Using CollectorTypeCMC GC.
+12-06 02:33:34.615  5678  5678 W com.mtgscanner: Unexpected CPU variant for x86: x86_64.
+12-06 02:33:34.615  5678  5678 W com.mtgscanner: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-06 02:33:34.624  5678  5678 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-06 02:33:34.661  5678  5678 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-06 02:33:34.662  5678  5678 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-06 02:33:35.160  5678  5678 D nativeloader: Configuring clns-9 for other apk /data/app/~~11LBvQCsK_L_C3U2vqlRYA==/com.mtgscanner-hBAJhZfk1EHXPKhi-fcTAA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~11LBvQCsK_L_C3U2vqlRYA==/com.mtgscanner-hBAJhZfk1EHXPKhi-fcTAA==/lib/x86_64:/data/app/~~11LBvQCsK_L_C3U2vqlRYA==/com.mtgscanner-hBAJhZfk1EHXPKhi-fcTAA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.mtgscanner
+12-06 02:33:35.166  5678  5678 I com.mtgscanner: AssetManager2(0x7a5128065b98) locale list changing from [] to [en-US]
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment: Currently set values for:
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment: com.mtgscanner is not listed in per-application setting
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment: com.mtgscanner is not listed in ANGLE allowlist or settings, returning default
+12-06 02:33:35.169  5678  5678 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-06 02:33:35.245  5678  5678 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-06 02:33:35.348  5678  5678 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-06 02:33:35.356  5678  5712 D WM-ForceStopRunnable: The default process name was not specified.
+12-06 02:33:35.358  5678  5712 D WM-ForceStopRunnable: Performing cleanup operations.
+12-06 02:33:35.380  5678  5712 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-06 02:33:35.398  5678  5712 D WM-SystemJobScheduler: Reconciling jobs
+12-06 02:33:35.406  5678  5712 D WM-ForceStopRunnable: Found unfinished work, scheduling it.
+12-06 02:33:35.421  5678  5712 D WM-SystemJobScheduler: Scheduling work ID a1789e18-bb1c-4258-9221-eac86c5b3016 (com.mtgscanner.data.sync.CardDataSyncWorker), Job ID 82
+12-06 02:33:35.496  5678  5678 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x9000030 pkg=com.mtgscanner cmp=com.mtgscanner/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
+12-06 02:33:35.500  5678  5715 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-06 02:33:35.501  5678  5678 I com.mtgscanner: AssetManager2(0x7a512806a698) locale list changing from [] to [en-US]
+12-06 02:33:35.534  5678  5715 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-06 02:33:35.534  5678  5715 I EGL_emulation: Opening libGLESv2_emulation.so
+12-06 02:33:35.539  5678  5715 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:33:35.548  5678  5678 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+12-06 02:33:35.549  5678  5678 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-06 02:33:35.630  5678  5678 W HWUI    : Unknown dataspace 0
+12-06 02:33:35.917  5678  5682 I com.mtgscanner: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-06 02:33:36.958  5678  5678 I com.mtgscanner: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app) using reflection: allowed
+12-06 02:33:36.976  5678  5690 I HWUI    : Davey! duration=1319ms; Flags=1, FrameTimelineVsyncId=154768, IntendedVsync=1088967010072, Vsync=1088967010072, InputEventId=0, HandleInputStart=1088969996300, AnimationStart=1088970055100, PerformTraversalsStart=1088970112800, DrawStart=1089948861900, FrameDeadline=1088983676738, FrameStartTime=1088969976200, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1089968110700, SyncStart=1089968388700, IssueDrawCommandsStart=1089968476800, SwapBuffers=1090230380400, FrameCompleted=1090286733000, DequeueBufferDuration=21500, QueueBufferDuration=271400, GpuCompleted=1090286623100, SwapBuffersCompleted=1090286733000, DisplayPresentTime=0, CommandSubmissionCompleted=1090230380400, 
+12-06 02:33:36.982  5678  5678 I Choreographer: Skipped 74 frames!  The application may be doing too much work on its main thread.
+12-06 02:33:37.100  5678  5678 W HWUI    : Image decoding logging dropped!
+12-06 02:33:37.245  5678  5690 I HWUI    : Davey! duration=1484ms; Flags=0, FrameTimelineVsyncId=154791, IntendedVsync=1089067010068, Vsync=1090300343352, InputEventId=0, HandleInputStart=1090315679900, AnimationStart=1090315723100, PerformTraversalsStart=1090378456100, DrawStart=1090416149600, FrameDeadline=1090317010018, FrameStartTime=1090315283400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1090440445500, SyncStart=1090446355800, IssueDrawCommandsStart=1090446568400, SwapBuffers=1090549559700, FrameCompleted=1090557847600, DequeueBufferDuration=18600, QueueBufferDuration=377800, GpuCompleted=1090557763400, SwapBuffersCompleted=1090557847600, DisplayPresentTime=0, CommandSubmissionCompleted=1090549559700, 
+12-06 02:33:37.521  5678  5688 I HWUI    : Davey! duration=1777ms; Flags=1, FrameTimelineVsyncId=154791, IntendedVsync=1089067010068, Vsync=1090300343352, InputEventId=0, HandleInputStart=1090315679900, AnimationStart=1090315723100, PerformTraversalsStart=1090378456100, DrawStart=1090702725100, FrameDeadline=1089083676734, FrameStartTime=1090315283400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1090715109500, SyncStart=1090715346600, IssueDrawCommandsStart=1090715399200, SwapBuffers=1090799143100, FrameCompleted=1090844372600, DequeueBufferDuration=24000, QueueBufferDuration=200700, GpuCompleted=1090844259500, SwapBuffersCompleted=1090844372600, DisplayPresentTime=0, CommandSubmissionCompleted=1090799143100, 
+12-06 02:33:37.527  5678  5678 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-06 02:33:37.704  5678  5688 I HWUI    : Davey! duration=716ms; Flags=0, FrameTimelineVsyncId=154869, IntendedVsync=1090317010018, Vsync=1090850343330, InputEventId=0, HandleInputStart=1090861092100, AnimationStart=1090861118600, PerformTraversalsStart=1090875656300, DrawStart=1090891787100, FrameDeadline=1090867009996, FrameStartTime=1090859856400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1090904874900, SyncStart=1090905683400, IssueDrawCommandsStart=1090905785400, SwapBuffers=1090927121700, FrameCompleted=1091033977500, DequeueBufferDuration=24800, QueueBufferDuration=380800, GpuCompleted=1091033876300, SwapBuffersCompleted=1091033977500, DisplayPresentTime=0, CommandSubmissionCompleted=1090927121700, 
+12-06 02:33:38.346  5678  5678 I Choreographer: Skipped 45 frames!  The application may be doing too much work on its main thread.
+12-06 02:33:38.412  5678  5688 I HWUI    : Davey! duration=811ms; Flags=0, FrameTimelineVsyncId=155262, IntendedVsync=1090917009994, Vsync=1091667009964, InputEventId=0, HandleInputStart=1091679345700, AnimationStart=1091679360400, PerformTraversalsStart=1091691763200, DrawStart=1091691822200, FrameDeadline=1091683676630, FrameStartTime=1091679116800, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1091694275500, SyncStart=1091694640400, IssueDrawCommandsStart=1091694793400, SwapBuffers=1091696412800, FrameCompleted=1091728990900, DequeueBufferDuration=20800, QueueBufferDuration=271300, GpuCompleted=1091728881000, SwapBuffersCompleted=1091728990900, DisplayPresentTime=0, CommandSubmissionCompleted=1091696412800, 
+12-06 02:33:38.415  5678  5678 D InsetsController: hide(ime(), fromIme=false)
+12-06 02:33:38.415  5678  5678 I ImeTracker: com.mtgscanner:e429453c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-06 02:33:38.456  5678  5689 I HWUI    : Davey! duration=835ms; Flags=0, FrameTimelineVsyncId=155262, IntendedVsync=1090917009994, Vsync=1091667009964, InputEventId=0, HandleInputStart=1091679345700, AnimationStart=1091679360400, PerformTraversalsStart=1091691763200, DrawStart=1091694875800, FrameDeadline=1091700343296, FrameStartTime=1091679116800, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1091699322500, SyncStart=1091731495800, IssueDrawCommandsStart=1091731582800, SwapBuffers=1091746005600, FrameCompleted=1091784675400, DequeueBufferDuration=21900, QueueBufferDuration=200300, GpuCompleted=1091784675400, SwapBuffersCompleted=1091776499800, DisplayPresentTime=0, CommandSubmissionCompleted=1091746005600, 
+12-06 02:33:38.599  5678  5678 I ImeTracker: system_server:309868d: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-06 02:33:38.779  5678  5740 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-06 02:33:38.792  5678  5712 W HWUI    : Image decoding logging dropped!
+12-06 02:33:38.793  5678  5734 W HWUI    : Image decoding logging dropped!
